@@ -1,0 +1,17 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/auth/login/route": "app/api/auth/login/route.js",
+  "/api/tables/[id]/join/route": "app/api/tables/[id]/join/route.js",
+  "/api/auth/me/route": "app/api/auth/me/route.js",
+  "/api/tables/[id]/open/route": "app/api/tables/[id]/open/route.js",
+  "/api/tables/[id]/state/route": "app/api/tables/[id]/state/route.js",
+  "/api/auth/logout/route": "app/api/auth/logout/route.js",
+  "/api/tables/[id]/players/route": "app/api/tables/[id]/players/route.js",
+  "/api/tables/[id]/route": "app/api/tables/[id]/route.js",
+  "/api/tables/[id]/reset-round/route": "app/api/tables/[id]/reset-round/route.js",
+  "/page": "app/page.js",
+  "/api/tables/[id]/force-cards/route": "app/api/tables/[id]/force-cards/route.js",
+  "/api/tables/route": "app/api/tables/route.js",
+  "/api/auth/register/route": "app/api/auth/register/route.js",
+  "/api/tables/[id]/start/route": "app/api/tables/[id]/start/route.js"
+}
